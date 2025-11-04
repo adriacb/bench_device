@@ -1,0 +1,8 @@
+name,start_time,end_time,duration_s,cpu_percent_avg,cpu_percent_max,gpu_util_percent_avg,gpu_util_percent_max,mem_rss_mb_max,gpu_power_w_avg,gpu_power_w_max,rapl_power_w_avg,rapl_power_w_max,os,python,torch,device_backend,device_name
+matmul,1761914087.902407,1761914088.1093469,0.2069399356842041,34.86666666666667,49.2,,,371.6015625,,,,,Windows-11-10.0.26100-SP0,3.12.11,2.4.1+cpu,cpu,"AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD"
+cnn_inference,1761914088.1093469,1761914097.1806424,9.071295499801636,65.6063829787234,88.7,,,976.83203125,,,,,Windows-11-10.0.26100-SP0,3.12.11,2.4.1+cpu,cpu,"AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD"
+mlp_inference,1761914097.1886468,1761914097.6573503,0.4687035083770752,44.1,61.1,,,977.0625,,,,,Windows-11-10.0.26100-SP0,3.12.11,2.4.1+cpu,cpu,"AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD"
+vision_resnet50,1761914097.6612399,1761914136.2916894,38.630449533462524,58.45360824742268,90.8,,,724.53125,,,,,Windows-11-10.0.26100-SP0,3.12.11,2.4.1+cpu,cpu,"AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD"
+hf_embeddings,1761914136.2977,1761914152.1743286,15.876628637313843,50.07037037037037,73.1,,,798.91015625,,,,,Windows-11-10.0.26100-SP0,3.12.11,2.4.1+cpu,cpu,"AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD"
+ort_mlp,1761914152.180341,1761914152.180341,0.0,25.0,50.0,,,798.8984375,,,,,Windows-11-10.0.26100-SP0,3.12.11,2.4.1+cpu,cpu,"AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD"
+tensorrt_placeholder,1761914152.1838465,1761914152.1838465,0.0,0.0,0.0,,,798.8984375,,,,,Windows-11-10.0.26100-SP0,3.12.11,2.4.1+cpu,cpu,"AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD"
